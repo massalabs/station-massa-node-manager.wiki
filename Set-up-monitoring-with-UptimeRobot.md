@@ -4,7 +4,7 @@
 
 ## Step by step
 
-- create an account at uptimerobot.com
+- create an account at <https://uptimerobot.com>
 - create a monitor 
 ![image](https://user-images.githubusercontent.com/11590067/220603972-01579952-af81-470d-a5cd-c9694a6adb28.png)
 - choose PORT method, enter your node IP address or host-name, choose custom port, set port to 33035
